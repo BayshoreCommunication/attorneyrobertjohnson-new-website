@@ -22,6 +22,7 @@ import BlackBoxDataProvesFaultFloridaCarAccident from "@/components/static-blogs
 import HowToRespondIfAnInsuranceCompanyRequestsARecordedStatement from "@/components/static-blogs/blogs/how-to-respond-if-an-insurance-company-requests-a-recorded-statement";
 import WhatDocumentsShouldYouNeverSignAfterAPersonalInjuryAccident from "@/components/static-blogs/blogs/what-documents-should-you-never-sign-after-a-personal-injury-accident";
 import WhatIsSpoliationOfEvidenceAndWhyDoesItMatter from "@/components/static-blogs/blogs/what-is-spoliation-of-evidence-and-why-does-it-matter";
+import HowMedicalLiensAffectYourPersonalInjurySettlement from "@/components/static-blogs/blogs/how-medical-liens-affect-your-personal-injury-settlement";
 import { staticBlogPosts } from "@/components/static-blogs/staticBlogData";
 
 const staticBlogComponents = {
@@ -48,6 +49,8 @@ const staticBlogComponents = {
     WhatDocumentsShouldYouNeverSignAfterAPersonalInjuryAccident,
   "what-is-spoliation-of-evidence-and-why-does-it-matter":
     WhatIsSpoliationOfEvidenceAndWhyDoesItMatter,
+  "how-medical-liens-affect-your-personal-injury-settlement":
+    HowMedicalLiensAffectYourPersonalInjurySettlement,
 };
 
 

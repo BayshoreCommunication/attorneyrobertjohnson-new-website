@@ -465,6 +465,33 @@ export const spoliationOfEvidenceMatterBlog = {
   },
 };
 
+export const howMedicalLiensAffectSettlementBlog = {
+  slug: "how-medical-liens-affect-your-personal-injury-settlement",
+  title: "How Medical Liens Affect Your Personal Injury Settlement",
+  metaTitle: "Medical Liens And Your Personal Injury Settlement",
+  description:
+    "Learn how medical liens affect your personal injury settlement, reduce your payout, and explore ways to negotiate eligible medical reimbursement claims.",
+  shortDescription:
+    "Learn how medical liens affect your personal injury settlement in Tampa, Florida, including hospital lien laws, health insurance subrogation, and negotiating lien reductions.",
+  createdAt: "2026-12-08T12:00:00.000Z",
+  updatedAt: "2026-12-08T12:00:00.000Z",
+  published: true,
+  body:
+    "Medical liens reduce your final personal injury payout directly by giving healthcare providers, insurers or government entities a legal right to payment from your settlement proceeds before you receive your money.",
+  featuredImage: {
+    image: {
+      url: "/images/static-blogs/how-medical-liens-affect-your-personal-injury-settlement.webp",
+    },
+    altText:
+      "Medical lien document on a clipboard with a stethoscope and pen beside a crashed car, scales of justice, and a Tampa highway sign in the rain.",
+    title: "How Medical Liens Affect Your Personal Injury Settlement",
+    description:
+      "Learn how medical liens affect your personal injury settlement in Tampa, Florida, including hospital lien laws, health insurance subrogation, and negotiating lien reductions.",
+    caption:
+      "Understand how medical liens impact your final personal injury payout and how an attorney can negotiate to maximize your compensation.",
+  },
+};
+
 export const staticBlogPosts = [
   floridaStatuteReposeBlog,
   dashcamFootagePersonalInjuryClaimBlog,
@@ -484,6 +511,7 @@ export const staticBlogPosts = [
   howToRespondIfAnInsuranceCompanyRequestsARecordedStatementBlog,
   whatDocumentsShouldYouNeverSignAfterAPersonalInjuryAccidentBlog,
   spoliationOfEvidenceMatterBlog,
+  howMedicalLiensAffectSettlementBlog,
 ];
 
 
